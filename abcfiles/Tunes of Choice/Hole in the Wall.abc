@@ -1,0 +1,15 @@
+%abc-2.1
+X: 1795132782
+T: The Hole In The Wall
+C: Henry Purcell (1698)
+Z: Cameron Cross
+R: three-two
+M: 3/2
+L: 1/16
+Q: 1/2=60
+K: Gmin
+%
+|:"Bb"d3e de f2 "F"c2f2 |"Gm"B3 c Bc d2 "Dm"A2d2|"Eb"G3 A GA B2 "Bb"F2d2|"Eb" B6 "F"A2 "Bb"B4:|
+"Gm"b3 a ga b2 "Cm"a2 g2|"D"^f3 g fg a2d2a2     |"Gm"b3 a ga b2 "Cm"a2g2|"D"g6 ^f2 "Gm"g4     |
+"Eb"G3 A GA B2 "F"AB c2 |"Gm"B3c Bc d2 "F"cd e2 |"Bb"d3e de f2 "Eb"F2f2 |"F"d6 cd "Bb"B4      |]
+

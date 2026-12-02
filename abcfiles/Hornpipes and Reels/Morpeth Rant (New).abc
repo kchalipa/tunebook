@@ -12,17 +12,17 @@ Q: 1/2=105
 K: Dmaj
 %
 [P:{A}] (3ABc|:\
-"D" d2 AG FDFA | "G" BGBd "A" cAce | "D" f2 fd "G" gfed | "A" c2 e2 e2 (3ABc | 
-"D" d2 AG FDFA | "G" BGBd "A" cAce | "D" fdef  "G" gfed | "A" A2 d2 "D" d2 (3ABc |
-"D" d2 AG {FG}FDFA | "G" BGBd "A" cAce | "D" dfaf "G" bagf | "A" gfed cdeg | 
-"D" fdAF DFAd | "G" BGBd "A" cAce | "D" dfaf "G" gfed | "A" AD [dF]4 "D" fe || 
+"D" d2 AG FDFA | "G" BGBd "A" cAce | "D" f2fd "Em" gfed | "A" cdec Agfe | 
+"D" dcdA FDFA  | "G" BGBd "A" cAce | "D" dfaf  "G" gfec | "A" A2 d2 "D" d2 (3ABc |
+"D" d2 AG FDFA | "G" BGBd "A" cAce | "D" dfaf "Em" bagf | "A" gfed cdeg | 
+"D" fdAF DFAd  | "G" BGBd "A" cAce | "D" dfaf  "G" bgec | "A" Addc [dF]2 "D" fe || 
 %
 %%vskip 0.5cm
 [P:{B}]
-"D" dfaf dfaf | "G" gfef "Em" g2 ef | "A" gfed cdeg | "D" fede f2 fe |
-"D" dfaf dfaf | "G" gfef "Em" g2 ef | "A" gfed cAag | "D" fedc d2 fe |
-"D" dfaf bfaf | "G" geBe "Em" [Bg]3 e  | "A" gfed cdeg | "D" {fg}fefg {fg}fedc  |
-"D" dfaf dfaf | "G" gfef "Em" g2 ef | "A" gfed ceag | "D" fedc dABc :|
+"D" dfaf dfaf | "G" gfef "Em" g2 ef  | "A" gfed cdeg | "D" fede f2 fe |
+"D" dfaf dfaf | "G" gfef "Em" g2 ef  | "A" gfed cAag | "D" fedc d2 fe |
+"D" dfaf bfaf | "G" geBe "Em" [Bg]3e | "A" gfed cdeg | "D" {fg}fefg fedc  |
+"D" dfaf dfaf | "G" geBe "Em" g2 ef  | "A" gfed ceag | "D" fedc dABc :|
 %
 % text Chords: D G/A D/G A7 | D G/A D/G A/D :|   D G/Em A D | D G/Em A D :|
 %
