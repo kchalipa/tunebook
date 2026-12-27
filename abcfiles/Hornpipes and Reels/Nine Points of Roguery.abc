@@ -5,8 +5,8 @@ T: a.k.a. The Black Mare of Fanad
 C: Trad.
 R: reel
 M: 4/4
-Q: 1/2=100
-S: Loosely from Maggie Sansone (Mist and Stone, 1990) and _Ho-ro-gheallaidh vol. 1_.
+Q: 1/2=105
+S: Too many to count. I listened to half a dozen versions, found the parts I liked the best, and added my own on top.
 Z: Cameron Cross
 N: It's common to play an Em in the 4th bar of this tune (both A and B parts), but I've also seen it done with C
 N: and I really like how that sounds. Those who want to play the melody over an Em chord can substitute a B note 
@@ -15,36 +15,28 @@ K: Dmaj
 %
 [P:{A}] A,2 |:\
 "D"D2FD "G"GEFE | "D"DEFG ABAF | D2FD "Bm"GEFd | "C"=cEEc "G"BEGE | 
-"D"D2FD "G"GEFE | "D"DEFG AdAF | DEFA "A7"GAce | "D"dDDA, D2A2 :|
-%
-[P:{B}]
-"C"[=c3E]A "G"[GB]3[A,F] | "D"[FA]2AB AGFE | D2FD "Bm"GEFA | "C"=cE (3EEE "G"=CEGB |
-"C"=cBAc "G"BAGB | "D"Adcd fdAF | D2FA "A7"GAce | "D"d2 dc d2A2 :|
-%
-[P:{A'}]
-"D"d2fd "G"gefe | "D"defg abaf | d2fd "Bm"gefa | "C"!4!=c'ee!4!c' "G"!4!bege |
-"D"d2fd "G"gefe | "D"defg abaf | defg "A7"agfe | "D"egfe f(d[fd]2) :|
-[P:{B}]
-"C"=cedc B2 (3dcB | "D" A2AB AGFE | DEFA "Bm"GFEd | "C"=cEEc "G"cEEB |
-"C"=cAAc "G"BAGB | "D"Adce fdAF | DEFA "A7"GAce | "D"d2 dc d2A2 :|
-%
+"D"D2FD "G"GEFE | "D"DEFG AdAF | DEFG "A7"ABcA | "D"dAFA D[DA,]3 |
+"D"D2FD "G"GFED | "D"AdAF AdAF | DA,DF "Bm"GFEd | "C"=cE [cE][cG] "G"[cE]2GE |
+"D"DDFD "G"GFED | "D"AdAF ABAF | D2FD "A7"GFEc | "D"dD [dD][Ed] D2B2 ||
 %
 %%vskip 1cm
-[P:Variation]
-"D"D2FD "G"GFED | "D"AdAF AdAF | DA,DF "Bm"GFEd | "C"=cE [cE][Ed] "G"[cE]2GE |
-"D"DDFD "G"GFED | "D"AdAF ABAF | D2FD "A7"GFEc | "D"dD [dD][Ed] D2A,2 :|
+[P:{B}]
+"C"[=cEG,]3([G,D] "G"[DB]3)([A,D] | "D"[DA]2) AB AGFE | D2FD "Bm"GEFA | "C"=cEGE "G"=CEGB |
+"C"=cBAc "G"BAGB | "D"Adcd fdAF | DEFA "A7"GAce | "D"d2dc d2B2 |
+"C"[=cE]2 cA "G"BdBG | "D"[DA]2 (3(dcB) AGFE | DA,DE "Bm"FGAB |"C"=cE [cE]3 "G"GAB |
+"C"=cGEc "G"BGDB, | "D"([A,D][DA])(de) fdAF | DEFG "A7"ABcA | "D"dfec d2 (3(ABc) ||
 %
-"C"[A,E=c]4 "G"[G,DB]4 | "D"[A,DA]4 AdAF | D2[AD]2- "Bm"[AD]F AB |"C"[=cE]4- "G"[cE]GAB |
-"C"=cGEc "G"BGDB, | "D"A,Dde fdAF | DEFG "A7"ABcA | "D"dfec d2A2 :|
+%%vskip 1cm
+[P:{A'}]
+"D"d2fd "G"gefe | "D"defg abaf | defa "Bm"gfe!4!d' | "C"(=c'a)(ac') "G"be!2!ge |
+"D"dffd "G"fgfe | "D"defg abaf | defg "A7"abaf | "D"egfe fd (3(ABc) |
+"D"df2d "G"g2(fg | "D"!1!a2)(a!4!d') agfe | dAdf "Bm"gfed'| "C"(=c'e)[c'e][d'e] "G"[c'e]2 (3(ABc) | 
+"D"d2(fd) "G"ge(fg | "D"!1!a)(d'af) abaf | defg "A7"abc'a | "D"d'afa d4 ||
 %
-"D"d2(fd) "G"ge(fg | "D"!1!a2)(a!4!d') agfe | dAdf "Bm"gfed'| "C"(=c'e)[c'e][d'e] "G"[c'e]2 (3ABc | 
-"D"d2(fd) "G"gefg | "D"!1!(ad'a)(f ab)af | defg "A7"abc'a | "D"d'afa d2A,2 :|
+%%vskip 1cm
+[P:{B'}]
+"C"[A,E=c]4 "G"[B,GB]4 | "D"[A,Fd]4 AdAF | D2[AD]2- "Bm"[AD]F AB | "C"=cE[cE]4 "G"AB |
+"C"=cdcA "G"BGFG | "D" DFAd fdAF | DEFD "A7"GFEC | "D"DFEC D2B,2 |
+"C"[=CE]3[EC] "G"[B,D][B,G][B,D][G,D] | "D"[A,DA]2 AB AGFE | D2DE "Bm" FGAd | "C"=cEEc "G"BEGB |
+"C"=cBAc "G"BAGE | "D"(3(DEF) (3(ABd) fdAF | DEFG "A7"ABcA | "D"dAFA D[A,D]3 :|
 %
-"C"=C[EC]2[EC] "G"[B,D][B,G][B,D][G,D] | "D"[A,DA]2 AB AGFE | D2DE "Bm" FGAd | "C"=cE [Ec]3 "G"GAB |
-"C"=cBAc "G"BdBG | "D"(3DEF (3ABd fdAF | DEFG "A7"ABcA | "D"dAFA D2A,2 :|
-
-
-
-% With Em: https://youtu.be/QaSyWh39Uv8?si=bHjxNgsaiIOtb9XH
-% With C: https://youtu.be/vMziNZQrUnc?si=PpVt6Y5JkHdXntAj
-% With both: https://youtu.be/C7xbibkafvo?si=iXhoJ3q3Cq0_iwNt

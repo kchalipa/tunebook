@@ -6,23 +6,30 @@ Z: Cameron Cross
 R: reel
 M: 4/4
 Q: 1/2=105
-S: A-part var. by Oscar Harper at https://tunearch.org/wiki/Bitter_Creek.
+S: Mostly me. Some reference to the version by Oscar Harper at https://tunearch.org/wiki/Bitter_Creek.
 K: Gmaj
 %
-[P:{A}]ga|\
-"G"bgdg edBe | "C"dBGB AGEG | "G"DB,DG Bdge | "D"dBA^G A2ga |
-"G"bgdg edBe | "C"dBGB AGEG | "D"DB,DG EFGA | "G"BGAG [G2B2][G,2D2] |
-"G"gedg edBd | "C"gage dBGE | "G"G,B,DG EFGA | "D"BdB^G A2b^a |
-"G"bgdg edBe | "C"dBGB AGEG | "D"(3(DEF) GA Bdge | "G"dBAG [G2B2] GE ||
-[P:{B}]
-"G"DB,2D B,DGF   | "C"EC2E CEGE | "G"DB,DG Bdge | "D"dBA^G A2 (3(GFE) |
-"G"DB,G,A, B,GFG | "C"ECG,C EFGE| "D"DB,DG Bdge | "G"dBAF G2ge |
-"G"dBGB dgfg     | "C"ecBc efge | "G"dBGB dega |  "D"bgag fage |
-"G"dBGA Bgfg     | "C"ecBc efge | "D"dBGA Bdga |  "G"bgaf g2[G,2D2] ||
-%%vskip 0.5cm
-[P:{A} (var.)]
-"G"G2g2 dedc  | "C"BGAG [E3A3](G | "G"DB,)vDF GABe | "D"dBAG A2G2 |
-"G"G,2g2 dedc | "C"BGAG EFGE     | "D"DB,DF GABe   | "G"dBAF G2g2 |
-"G"gage dged  | "C"gded Bcd2     | "G"gage dged    | "D"BGAF EGGD |
-"G"G,age dged | "C"gded Bddg     | "D"gage dged    | "G"BGAF G4 ||
+[P:{A}]ga|:\
+"G"bgdg edBe | "C"dBGB AGEG | "G"(3(DEF) GA Bdge | "D"dBA^G A2ga |
+"G"bgdg edBe | "C"dBGB AGEG | "D"DB,DG Bdge |1 dBAF "G"GG,3 :|2 dBAF "G"G2GE ||
+[P:{B}]|:\
+"G"DB,2D B,DGF | "C"EC2E CEGE | "G"DB,DG Bdge | "D"dBA^G A2 (A/G/F/E/) |
+"G"DB,B,D B,DGF | "C"ECE=F E2GE | "D"DB,DG Bdge |1 dBAF "G"G2 (3(GFE) :|2 dBAF "G"GG,3 ||
+[P:{A}]|:\
+"G"g2 (3(gag) d2 (3(ded) | "C"B2 (3(BcB) AGEG | "G"G,B,DG Bdge | "D"dBA^G A2b^a |
+"G"bgdB gdBG | "C"dBGD BGDB, | "D"G,B,DG Bdge |1 dBAF "G"GG,3 :|2 dBAF "G"G2GE ||
+[P:{B}]|:\
+"G"DB,G,A, B,GFG | "C"ECG,C EFGE| "G"DB,DG Bdge | "D"dBA^G A2 (3(GFE) |
+"G"DB,G,A, B,GFG | "C"ECG,C EFGE| "D"DB,DG Bdge |1 dBAF "G"G2GE :|2 dBAF "G"G2DB, ||
+[P:{A}]|:\
+"G"G,2g2 dedc | "C"BGAG [EA]2GE  | "G"DB,DF GABe | "D"dBAG EFGA |
+"G"B2g2  de2d | "C"BGAG EFGE     | "D"DB,DF GABe |1 dBAF "G"G2DB, :|2 dBAF "G"G2Bd ||
+[P:{A}]|:\
+"G"gage dged  | "C"gded Bcd2     | "G"gage dged  | "D"BGAG EGDB, |
+"G"G,bge dged | "C"gded Bddg     | "D"gage dged  |1 BGAF "G"G2ef :|2 BGAF "G"G2ge ||
+[P:{B}]|:\
+"G"dBGA Bgfg | "C"ecBc efge | "G"dBGA Bdga |  "D"bgag fage |
+"G"dBGA Bgfg | "C"ecBc efge | "D"dBGA Bdga |  "G"bgaf g2ge |
+"G"dBGA Bgfg | "C"ecBc efge | "G"dBGA B^cdB | "D"(3(FGA A)F DCB,A, |
+"G"G,B,DG EFGF | "C"ECG,C EF (3(GFE) | "D"DB,DG Bdge | dBAF "G"G G,3 :|
 %

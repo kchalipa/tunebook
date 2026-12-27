@@ -21,17 +21,17 @@ K: Amaj
 "E" GBEG BEGB | "A" AcEA cEBc | "B7" (dB)(cA) BG!4!AF | "E" (E^DE)(F E=D)CB, |
 "A" (A,C)(EC) !4!AEcA | "B7" (B,!4!D)(F!4!A) BFdc | "E" BAGF EDCB, | A,AE(C "A" A,2) (3(cBA |
 "E" G)[Be]EG [Be]EGB | "A" A[ce]EA [ce]EBc | "B7" dEcE BAGB | "E" (3(cde e)(f ed)cB |
-"A" (Ac)(ec) aec'e | "B7" (B^d)(fd) bfd'c' | "E" bagf edcB | Aae(c "A" A2) va2- ||
+"A" v(Ac)(ec) aec'e | "B7" v(B^d)u(fd) !4!bf!4!(d'c') | "E" u(ba)gf edcB | Aae(c "A" A2) va2- ||
 %
 %%vskip 1cm
 [P:Variation 1]
-"A" auc'ae caec  | AecA EABc | "B7" defd v(cde)u(c | "E" BE)vGB !4!e!0!efg |
-"A" ac'ae caec   | "D" AecA EABc | "E" v(dcB)u(d (3cec) vAc | vBEGB "A" A2u(a2 |
+"A" auc'ae caec  | AecA EABc | "B7" defd v(cd)u(ec) | "E" vBEGB (!4!e!0!ef)u(g |
+"A" ac')ae caec   | "D" AecA EABc | "E" v(dcB)u(d (3cec) vAc | vBEGB "A" A2u(a2 |
 "A" ac')vae caec | AecA EAcA | "B7" dfBd ceAc | "E" (B^AB)(c ^de)fg |
 "A" ac'ae caec | "D" v(Aac')u(a ec)vAc | "E" dcBd v(3(cec A)uc | BEGB "A" A2a2 ||
 %
 "E" gebg ebge | "A" !1!aec'a ec'ae | "B7" d'bc'a !2!b!2!gaf | "E" e^def e=dcB |
-"A" Acec aec'a | "B7" Bege !2!bed'c' | "E" ba!2!gf edcB | A2{g}a2 "A" A2a2 ||
+"A" v(Ac)(ec) aec'e | "B7" v(B^d)u(fd) !4!bf!4!(d'c') | "E" u(ba)gf edcB | A2{g}a2 "A" A2a2 ||
 "E" gebe gb(e!1!a | "A" c')(aec') aec'a | "B7" (d'bc')(a bg (3fgf) | "E" e^def e=dcB |
 "A" Acec aec'e | "B7" (B^d)(fd) bfd'c' | "E" bagf edcB | Aaec "A" A2a2 |]
 %

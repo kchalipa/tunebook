@@ -5,19 +5,48 @@ C: Trad.
 Z: Cameron Cross
 R: reel
 M: 4/4
-Q: 1/2=110
+Q: 1/2=100
 K: Bbmaj
 [P:A-part] 
 Bc|:\
-"Bb" dBFD B,CDF | BABd "Gm" [dg]2fg | "Bb" bfga "Gm" gfdg |1 "F" fdcd cBGB :|2 "F" fdcd "Bb" B2g2 ||
+"Bb" dBFD GFDB, | DFBd "Gm" gfdB | "Bb" bgfb "Gm" gfdg | "F" fdBd cBAB |
+"Bb" dBFD B,CDF | BABd "Gm" [dg]2 (3(fga) | "Bb" bfgb "Gm" gfdg | "F" fdcA "Bb" B2g2 :|
 [P:B-part]
-"Bb" fdfa "Gm" gfdf | "Bb" gfga "Gm" b2B2 | "Bb" fdfa "Gm" gfdg | "F" fdcd cBG2 | 
-"Bb" FGBf "Gm" gfdf | "Bb" gfga "Gm" b2ga | "F" bfga gfdg | "F" fdcd "Bb" B2DF ||
+"Bb" fdBb "Gm" gfdg | "Bb" fdcB "Gm" gabg | "Bb" fdBb "Gm" gfdg | "F" fd^cd =cBdg | 
+"Bb" fdBb "Gm" gfdg | "Bb" fdcB "Gm" gabg | "Bb" fdBb "Gm" gfdg | "F" fdcA "Bb" B2g2 :| 
 [P:C-part]|:\
-"Gm" G2G2 GFDF | GABc d4   | "D7" g2d2 edc2 | dcde dcBA | 
-"Gm" GFGA GFD2 | GABc d2D2 | "D7" D4 - DCB,C | "Gm" DEDB, G,4 :|
+"Gm" G4 GFDF | GABc d4   | "D7" g2d2 (3(ded)c2 | (3(cdc) Bd cBAG | "Gm" DFGA GFDF |
+GABc dcBG | "D7" DGFA GFDG |1 "Gm" FDCB, G,4 :|2 "Gm" FDCB, G,2 {^c}d=c||
 %
+%%vskip 2cm
+%
+[P:Variation 1]
+"Bb" BGFD CB,G,B, | DFBd "Gm" gfdf | "Bb" bgaf "Gm" gfdg | "F" fgfd cB[BG]2 |
+"Bb" (3(FGA) Bc dBGF | DB,DF "Gm" Bdga | "Bb" bgaf "Gm" (3(gab) fe | "F" dBcA "Bb" [Bf]2 [df][^cf] ||
+"Bb" dBFD GFDB, | DFBd "Gm" gfdB | "Bb" bf (3(gab) "Gm" gfd^c | "F" dgf^c d=cBG |
+"Bb" FGBc dBGF | DB,DF "Gm" Gfga | "Bb" bgaf "Gm" gbfe | "F" dBcA "Bb" B3 c ||
+%
+"Bb" [df]2fd "Gm" gfdg | "Bb" fBdf "Gm" gabg | "Bb" fdBd "Gm" ^gd=gd | "F" Bcdc BG[GB]2 | 
+"Bb" FGBc "Gm" dfgd | "Bb" (3(fgf) df "Gm" b2 (3(fga) | "Bb" bfgb "Gm" gfdc | "F" fdcA "Bb" B2 [G,D]2 |
+"Bb" [Bf]2 [G,D]2 "Gm" [Bg]fdg | "Bb" fBdf "Gm" gabg | "Bb" fdBd "Gm" ^gd=gd | "F" fdBd cB[BG]2 | 
+"Bb" FGBc "Gm" dfgd | "Bb" (3(fgf) df "Gm" b2 (3(fga) | "Bb" bfgb "Gm" gfdc | "F" fdcA "Bb" B4 ||
+%
+"Gm" G4 GFDF | GABc dBGD | "D7" FAdf bagf | edcd (3(cBA) (3(GFE) |
+"Gm" DFGA GFDF | GABc d2D2- | "D7" D^C DF D=CB,C | "Gm" DB,CB, G,4 |
+"Gm" G4 GFDF | GABc d4   | "D7" b2gb agfd | cB_dc BA (3(GFE) | 
+"Gm" DFGA GFDF | GABc d2D2- | "D7" D^C DF D=CB,C | "Gm" DB,CB, G,4 ||
+
+
+
+% Great first draft. Get this down, then transcribe another variation from Done Gone-Terry Morris-113 (The Legend Continues)
 % todo
+
+b part orig
+"Bb" FGBf "Gm" gfdf | "Bb" gfga "Gm" b2ga | "F" bfga gfdg | "F" fdcd "Bb" B2DF ||
+c part orig
+"Gm" DFGA GFD2 | GABc d2D2 | "D7" D4 - DCB,C | "Gm" DEDB, G,4 :|
+
+
 %
 %GFDB, | DFBd gfdf | bgfb gfdg | fdBd cBc^c |
 %dBFD GFDB, | DFBd gfdf | bgfb gfdg | fdcd [DB]4 ||
