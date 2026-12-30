@@ -4,10 +4,16 @@ T: Nichol Caisley's Hornpipe
 C: James Jackson (2026)
 R: hornpipe
 M: 4/4
-Q: 1/2=105
+N: Written for the wonderful Nick Caisley, who passed away on Nov. 22, 2026.
+Q: 1/2=90
 Z: Cameron Cross
 K: Dmaj
 %
-A3fd3A | G3ge3c | d3cd3e | f3dA3F | G3Be3G | F3Ad3f |
-e3dc3d | e4 (3B2A2G2 | F3Ad3F | G3Bd3G | F3Ad3e | f3dA3F |
-G3Be3g | f3ed3c | d4 d3c | d6|
+[P:{A}]
+"D" AfdA "G" Ggec | "D" dcde fdAF | "G" GBeG "G/F#" FAdf | "Em" edcd "A" e2 (3BAG | 
+"D" FAdF "G" GBdG | "D" FAde fdAF | "G" GBeg "A7" fedc | "D" d2 dc d2 FG :|
+%
+[P:{B}]
+"A" cBcd ecBA | "D" dcde fdBA | "G" gaba "Em" gfed | "A" cded cBAG | 
+"D" (3(FEF) dF "G" (3(GFG) eG | "D" (3(AGA) de fdAF | "G" GBeg "A7" fedc | "D" d2dc d4 :|
+%

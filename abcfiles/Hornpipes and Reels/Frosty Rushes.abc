@@ -11,9 +11,15 @@ K: Fmaj
 %
 [P:{A}] !3!c'b |:\
 "F"!1!a!3!fa!3!c' "Bb"!1!d!3!Bd!3!f | "C"!0!e!2!ceg "F"fefg | afge fagf | "C7"e2 c2 c2 c'b |
-"F"afac' "Bb"dBdf | "C"eceg "F"fefg | afge "C7"fdcB |1 "F"A2 F2 F2 c'b :|2 "F"A2 F2 F2 de ||
+"F"afac' "Bb"dBdf | "C"eceg "F"fefg | afge "C7"fdcB | "F"A2 F2 F2 c'b |
+"F"afac' "Bb"dBdf | "C"eceg "F"fefg | af (3(fga) bagf | "C7"ec[ce][de] [ec]2 c'b |
+"F"afac' "Bb"dBdf | "C"eceg "F"fefg | afgf "C7"edcB | "F"A2 F2 F2 de ||
+%
+%%vskip 1cm
 %
 [P:{B}] |:\
-"Dm"fd (3ddd AdFA | fd (3ddd AdFA | "A7"ge^cg ecge | a2ab agfe |
-|1 "Dm"fdAd FADA | fdAd FADA | "A7"d^cde fgfe | fde^c d2 de :|
-|2 "F"af (3fff cfAf | afcf Afga | "Gm"bgaf gefd | "C7"ec (3(=Bcd) c4 |]
+"Dm"fd^cd AdFA | fd^cd AdFA | "A7"ge^cg ecge | a2ab agfe |
+"Dm"fd^cd AdFA | fd^cd AdFA | "A7"d^cde fgfe | fde^c d2 de |
+"Dm"fdAd FADA | fdAd [FA][fA][DA][Af] | "A7"g^ceg cege | a^gab agfe |
+"F" afef cfAf | afcf Afga | "Gm"bgaf gefd | "C7"c=Bcd c4 :|
+%
